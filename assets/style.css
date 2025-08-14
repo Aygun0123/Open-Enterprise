@@ -1,0 +1,231 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.body{
+    background-color: rgba(0, 206, 206, 0.196);
+}
+
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1rem;
+    height: 100px;
+}
+.logo-section{
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+}
+.nav-items{
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    padding: .5rem 1rem;
+    color: #303031;
+}
+.nav-items:hover{
+    background: #71A894;
+    border-radius: .3rem;
+}
+
+.main-content {
+    flex: 1; 
+}
+/* hero section */
+.hero,
+.access {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 2rem 4rem;
+  background-color: #FFFFFF;
+}
+
+.hero-text,
+.access-text {
+  width: 617px;
+  height: 248px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-title,
+.access-title{
+  font-family: "Roboto", sans-serif;
+  font-size: 70px;
+  font-weight: 600;
+  color: #303031;
+  line-height: 80px;
+}
+.hero-item,
+.access-item{
+  font-family: "Open sans", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 24px;
+  color: #66645E;
+}
+
+.btn {
+  background-color: #71A894;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 10px;
+  align-self: flex-start;
+  transition: background-color 0.3s ease;
+}
+.btn:hover {
+  background-color: #43a047; 
+}
+.hero-image{
+    width: 733px;
+    height: 720px;
+}
+
+/* card section */
+.work-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.section-title {
+  font-style: "Roboto", sans-serif ;
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: #303031;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px;
+  width: 100%;
+}
+
+.card {
+  background-color: #fff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05); /* yüngül kölgə */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 104px;
+  height: 88px;
+  margin-bottom: 15px;
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card-item {
+  font-size: 18px;
+  line-height: 26px;
+  margin: 0 auto;
+}
+
+/* feature section */
+
+.feature,
+.commit,
+.proposal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+  background-color: #FFFFFF;
+  gap: 40px; /* elementlər arasında boşluq */
+}
+
+/* Sol tərəf (mətn) */
+.feature-text,
+.commit-text,
+.proposal-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.feature-text img,
+.commit-text img,
+.proposal-text img {
+  width: 80px;
+  height: 80px;
+}
+
+.feature-title,
+.commit-title,
+.proposal-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 64px;
+}
+
+.feature-description,
+.commit-description,
+.proposal-description {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 400;
+}
+
+.feature-image,
+.commit-image,
+.proposal-image {
+  flex: 0.75;
+}
+
+.feature-image img,
+.commit-image img,
+.proposal-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.access-image{
+    width: 644px;
+    height: 361px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8rem 2rem 1rem; 
+/* Bu, "üst sağ/sol aşağı" deməkdir */
+    flex-wrap: wrap;
+    background-color: #fff; /* istəyə uyğun */
+}
+
+
